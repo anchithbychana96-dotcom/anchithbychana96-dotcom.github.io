@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Anchith | Portfolio</title>
+
+  <!-- FONT AWESOME FOR ICONS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    /* RESET + BASE */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #020617;
+      color: #e5e7eb;
+    }
+
+    /* NAVBAR */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 32px;
+      background: rgba(15, 23, 42, 0.9);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid #1f2937;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 1.2rem;
+    }
+
+    .navbar nav a {
+      margin-left: 16px;
+      text-decoration: none;
+      color: #e5e7eb;
+      font-size: 0.95rem;
+    }
+
+    .navbar nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* HERO */
+    .hero {
+      min-height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+      text-align: center;
+      background: radial-gradient(circle at top, #1d4ed8, #020617);
+    }
+
+    .hero-text h1 {
+      font-size: 2.5rem;
+      margin-bottom: 16px;
+    }
+
+    .accent {
+      color: #38bdf8;
+    }
+
+    /* PROFILE IMAGE */
+    .profile-img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #38bdf8;
+      margin-bottom: 20px;
+      box-shadow: 0 0 25px rgba(56, 189, 248, 0.4);
+    }
+
+    /* BUTTONS */
+    .hero-buttons {
+      margin-top: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin: 6px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-size: 0.95rem;
+      cursor: pointer;
+      background: #38bdf8;
+      color: #020617;
+      font-weight: 600;
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: #e5e7eb;
+      border: 1px solid #e5e7eb;
+    }
+
+    /* SECTIONS */
+    .section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .section h2 {
+      font-size: 1.8rem;
+      margin-bottom: 24px;
+      border-left: 4px solid #38bdf8;
+      padding-left: 10px;
+    }
+
+    .section p {
+      margin-bottom: 10px;
+      color: #d1d5db;
+    }
+
+    /* EDUCATION */
+    .education-item {
+      background: #020617;
+      border: 1px solid #1f2937;
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 20px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .education-item:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 25px rgba(56, 189, 248, 0.15);
+    }
+
+    .education-item h3 {
+      color: #38bdf8;
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+    }
+
+    /* SKILLS */
+    .skills-container {
+      display: flex;
+      gap: 24px;
+      margin-top: 24px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .skill-box {
+      background: #020617;
+      border: 1px solid #1f2937;
+      border-radius: 14px;
+      padding: 24px;
+      width: 380px;
+    }
+
+    .skill-box h3 {
+      color: #38bdf8;
+      margin-bottom: 10px;
+    }
+
+    /* CONTACT */
+    .contact-list {
+      list-style: none;
+      margin-top: 16px;
+    }
+
+    .contact-list li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .contact-list i {
+      color: #38bdf8;
+      font-size: 1.2rem;
+    }
+
+    .contact-list a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+
+    .contact-list a:hover {
+      text-decoration: underline;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 600px) {
+      .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .skill-box {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">Anchith B.G</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <img src="./profile.jpg" alt="Anchith B.G" class="profile-img">
+      <h1><span class="accent">Anchith B.G</span></h1>
+      <p>| Exploring Technology & Innovation |</p>
+
+      <div class="hero-buttons">
+        <a href="Anchith_BG_Resume.pdf" class="btn btn-outline" download>Resume</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+      Hey! I'm Anchith. I enjoy bringing ideas to life using technology.
+      I'm currently learning HTML, CSS, JavaScript and building projects.
+    </p>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section">
+    <h2>Education</h2>
+
+    <div class="education-item">
+      <h3>SSLC</h3>
+      <p>Shantiniketan School (2022)</p>
+    </div>
+
+    <div class="education-item">
+      <h3>PU</h3>
+      <p>St. Michael’s PU College (2024)</p>
+    </div>
+
+    <div class="education-item">
+      <h3>B.E</h3>
+      <p>KVG College of Engineering (Present)</p>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <h2>Skills</h2>
+
+    <div class="skills-container">
+      <div class="skill-box">
+        <h3>Technical Skills</h3>
+        <ul>
+          <li>HTML, CSS, JavaScript</li>
+          <li>Java, C</li>
+        </ul>
+      </div>
+
+      <div class="skill-box">
+        <h3>Soft Skills</h3>
+        <ul>
+          <li>Communication</li>
+          <li>Teamwork</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+
+    <ul class="contact-list">
+      <li><i class="fa-solid fa-envelope"></i> <a href="mailto:anchithbychana96@gmail.com">anchithbychana96@gmail.com</a></li>
+      <li><i class="fa-brands fa-linkedin"></i> <a href="https://www.linkedin.com" target="_blank">LinkedIn</a></li>
+      <li><i class="fa-brands fa-github"></i> <a href="https://github.com/anchithbychana96-dotcom" target="_blank">GitHub</a></li>
+    </ul>
+  </section>
+
+</body>
+</html>
